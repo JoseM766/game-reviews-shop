@@ -1,0 +1,48 @@
+.checkout-form {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  max-width: 420px;
+}
+
+.checkout-form label {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  font-size: 0.9rem;
+  color: var(--text-muted);
+}
+
+.checkout-form input {
+  background-color: var(--bg-card);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 10px 12px;
+  color: var(--text);
+  font-size: 1rem;
+}
+
+.checkout-form input:focus {
+  outline: none;
+  border-color: var(--accent);
+}
+
+.checkout-form button {
+  margin-top: 8px;
+  align-self: flex-start;
+}
+
+.checkout-error {
+  color: var(--danger);
+  font-size: 0.9rem;
+  margin: 0;
+}
+
+.checkout-success {
+  max-width: 480px;
+}
+
+.checkout-success p {
+  color: var(--text-muted);
+  margin-bottom: 20px;
+}

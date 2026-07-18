@@ -1,0 +1,73 @@
+.item-detail {
+  display: grid;
+  grid-template-columns: 340px 1fr;
+  gap: 32px;
+}
+
+@media (max-width: 700px) {
+  .item-detail {
+    grid-template-columns: 1fr;
+  }
+}
+
+.item-detail-cover-wrapper {
+  position: relative;
+}
+
+.item-detail-cover {
+  width: 100%;
+  border-radius: var(--radius);
+  object-fit: cover;
+  max-height: 420px;
+  display: block;
+}
+
+.score-badge-lg {
+  top: 14px;
+  right: 14px;
+  width: 52px;
+  height: 52px;
+  font-size: 1.3rem;
+  border: 3px solid var(--bg);
+}
+
+.item-detail-info h1 {
+  margin: 0 0 6px;
+  font-size: 2.4rem;
+}
+
+.item-detail-meta {
+  color: var(--text-muted);
+  margin: 0 0 6px;
+  text-transform: uppercase;
+  font-size: 0.8rem;
+  letter-spacing: 0.06em;
+}
+
+.item-detail-review {
+  line-height: 1.7;
+  margin-bottom: 18px;
+  margin-top: 14px;
+}
+
+.item-detail-price {
+  font-family: var(--font-display);
+  font-size: 1.8rem;
+  font-weight: 600;
+  color: var(--accent);
+  margin-bottom: 6px;
+}
+
+.item-detail-added {
+  background-color: var(--bg-card);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 16px;
+  margin-top: 12px;
+}
+
+.item-detail-added-actions {
+  display: flex;
+  gap: 12px;
+  margin-top: 12px;
+}

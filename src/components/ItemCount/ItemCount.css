@@ -1,0 +1,39 @@
+.item-count {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  align-items: flex-start;
+  margin-top: 12px;
+}
+
+.item-count-selector {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  background-color: var(--bg-card);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 6px 14px;
+}
+
+.item-count-selector button {
+  background: none;
+  color: var(--text);
+  font-size: 1.1rem;
+  width: 26px;
+  height: 26px;
+  border-radius: 50%;
+  background-color: var(--bg-elevated);
+}
+
+.item-count-selector span {
+  min-width: 20px;
+  text-align: center;
+  font-weight: 600;
+}
+
+.item-count-stock {
+  color: var(--text-muted);
+  font-size: 0.85rem;
+  margin: 0;
+}
